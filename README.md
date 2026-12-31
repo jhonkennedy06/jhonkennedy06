@@ -1,45 +1,28 @@
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h1 style="display: inline-block">Hi there! I'm Jhon Kennedy&nbsp;</h1><img src="https://github.com/Dev-Cwsc/Dev-Cwsc/raw/main/img/waving-hand.gif" width="35"></summary>
-  </ul>
-</div>
+# Jhon Kennedy
 
-<div align="center">
-  <picture>
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=3399FF&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;Java+%26+JavaScript+%26+Python;" alt="Typing SVG"/>
-  </picture>
-</div>
+**Full Stack Developer and Technical Lead** at R2DA Tecnologia. Based in Brazil (UTC-3), open to remote work.
 
-## <picture><img src="./img/programmer.gif" width="50px"></picture> About Me
+I build and maintain business systems end to end: APIs, web interfaces, integrations, releases and code review.
 
-I'm a Full Stack Developer passionate about creating efficient and integrated solutions. With a solid foundation in **Vue.js** for dynamic interfaces and **Spring Boot** for robust APIs, I always aim to deliver high-quality software. My diverse background, which includes people management, has given me strong collaboration and problem-solving skills.
+- About 3 years of experience, from intern to technical lead of the company's internal admin system
+- Led a release across 8 repositories and removed over 70,000 lines of legacy code
+- BSc in Computer Science, IFMG (thesis approved in 2026, graduation in February 2027)
 
-- <img src="./img/brasil2.gif" alt="Bandeira do Brasil animada" width="25"> From Brazil, to the world!
-- 🎓 Computer Science undergraduate at the **Federal Institute of Minas Gerais (IFMG)**.
-- 🌱 Currently focusing on improving my skills in microservices architecture and cloud technologies.
-- 💬 Ask me about **Java, Spring Boot, Vue.js & PostgreSQL**.
+## Tech stack
 
-## <picture><img src="./img/beemo.gif" width="70px"></picture> Technologies & Tools
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,vue,js,postgresql,python,mysql,py,c,git,docker,postman,linux,idea,&perline=50" />
-  </a>
-</p>
+| | |
+|---|---|
+| **Backend** | Java, Spring Boot, Python, FastAPI |
+| **Frontend** | Vue.js, React, Next.js, TypeScript |
+| **Data** | PostgreSQL, MySQL, Redis |
+| **Delivery** | Git, GitHub Actions, Jenkins, ArgoCD |
 
-## <picture><img src="./img/git.gif" width="50px"></picture> GitHub Stats & Activity
+## Selected projects
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <a href="https://github.com/jhonkennedy06">
-        <img height="170em" src="https://github-readme-stats.vercel.app/api?username=jhonkennedy06&show_icons=true&theme=react&include_all_commits=true&count_private=true"/>
-        <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhonkennedy06&layout=compact&langs_count=7&theme=react"/>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/jhonkennedy06">
-        <img src="https://github-readme-activity-graph.vercel.app/graph?username=jhonkennedy06&theme=react" alt="Activity Graph"/>
-      </a>
-    </td>
-  </tr>
-</table>
+- **[iFiny](https://ifiny.vercel.app)**: personal finance web app in production. Next.js, React, TypeScript, PostgreSQL. Private code.
+- **[Adversarial noise as a CAPTCHA defense](https://github.com/jhonkennedy06/tcc-ruido-adversarial-captcha)**: undergraduate thesis. Python, PyTorch. ResNet-20 accuracy on 10,000 CIFAR-10 images fell from 92.59% to 23.48%.
+- **[MiniPascal compiler front end](https://github.com/jhonkennedy06/minipascal-compiler)**: course project in plain Python, with a hand-written lexer, recursive descent parser and symbol table. Code generation is partial.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/jhonkennedy06) · [Email](mailto:jhonkennedy0610@gmail.com)
