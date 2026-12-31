@@ -19,7 +19,7 @@ I build and maintain business systems end to end: APIs, web interfaces, integrat
 
 ## Selected projects
 
-- **[iFiny](https://ifiny.vercel.app)**: personal finance web app in production. Next.js, React, TypeScript, PostgreSQL. Private code.
+- **[Trem de Conta](https://tremdeconta.vercel.app)**: personal finance web app in production. Next.js, React, TypeScript, PostgreSQL. Private code.
 - **[Adversarial noise as a CAPTCHA defense](https://github.com/jhonkennedy06/tcc-ruido-adversarial-captcha)**: undergraduate thesis. Python, PyTorch. ResNet-20 accuracy on 10,000 CIFAR-10 images fell from 92.59% to 23.48%.
 - **[MiniPascal compiler front end](https://github.com/jhonkennedy06/minipascal-compiler)**: course project in plain Python, with a hand-written lexer, recursive descent parser and symbol table. Code generation is partial.
 
